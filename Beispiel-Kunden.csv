@@ -1,0 +1,6 @@
+Anrede,Vorname,Nachname,Geburtsdatum,Geschlecht,Titel,Telefon,Mobil,Email,Status
+Herr,Max,Müller,15.03.1985,Männlich,Dr.,+41 44 123 45 67,+41 79 123 45 67,max.mueller@example.com,Aktiv
+Frau,Anna,Schmidt,22.07.1990,Weiblich,,+41 31 234 56 78,+41 78 234 56 78,anna.schmidt@example.com,Aktiv
+Herr,Peter,Weber,10.11.1978,Männlich,Dipl. Ing.,+41 61 345 67 89,+41 77 345 67 89,peter.weber@example.com,Passiv
+Frau,Lisa,Fischer,05.05.1995,Weiblich,,+41 21 456 78 90,+41 76 456 78 90,lisa.fischer@example.com,Aktiv
+Herr,Thomas,Meyer,18.09.1982,Männlich,Prof.,+41 43 567 89 01,+41 75 567 89 01,thomas.meyer@example.com,Aktiv
